@@ -2,9 +2,9 @@
 
 ## Base branch
 
-**Always open PRs against `dev`.** Never use `main` as the PR base in this repository.
+**Always open PRs against `dev`.** Never use `main` as the PR base, except for release PRs (see [releases.md](releases.md)).
 
-When using `gh pr create`, always pass `--base dev`.
+When using `gh pr create`, always pass `--base dev` (`--base main` for a release PR).
 
 ## Author paragraph (required before drafting)
 
