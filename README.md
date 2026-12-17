@@ -11,7 +11,6 @@ This is not a library player. Items without a matched, playable preview never en
 | [docs/README.md](docs/README.md) | Doc index |
 | [docs/product.md](docs/product.md) | Product intent and journeys |
 | [docs/architecture.md](docs/architecture.md) | Stack, data flow, APIs |
-| [docs/contributing.md](docs/contributing.md) | Branches, PRs, conventions |
 | [docs/ops.md](docs/ops.md) | Deploy and releases |
 | [docs/roadmap.md](docs/roadmap.md) | Unshipped ideas |
 | [docs/testing.md](docs/testing.md) | E2E layout and how to run tests |
