@@ -1,8 +1,3 @@
----
-description: Semantic versioning and how to cut GitHub Releases for Bricola
-alwaysApply: true
----
-
 # Releases
 
 ## Versioning

@@ -16,7 +16,7 @@ This is not a library player. Items without a matched, playable preview never en
 | [docs/testing.md](docs/testing.md) | E2E layout and how to run tests |
 | [CHANGELOG.md](CHANGELOG.md) | Released changes |
 
-Agent UI rules live in [AGENTS.md](AGENTS.md). Branch and brand policy live under [`.cursor/rules/`](.cursor/rules/).
+Agent UI rules live in [AGENTS.md](AGENTS.md). Branch and brand policy live under [`.claude/rules/`](.claude/rules/).
 
 ## Scripts
 

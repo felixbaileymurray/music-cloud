@@ -90,7 +90,7 @@ There is **no** server database of listening data.
 | URL hash `#cl1=…` | Compressed share document |
 | Downloaded JSON | Share / save snapshot (`ShareDocumentV1`) |
 
-`APP_ID` is `collage`. Derive DB names from helpers in `src/lib/app-id.ts`. Do not hardcode the string in call sites. Product rename does **not** change `app-id.ts`. See [`.cursor/rules/brand.mdc`](../.cursor/rules/brand.mdc).
+`APP_ID` is `collage`. Derive DB names from helpers in `src/lib/app-id.ts`. Do not hardcode the string in call sites. Product rename does **not** change `app-id.ts`. See [`.claude/rules/brand.md`](../.claude/rules/brand.md).
 
 ## Share and save
 
@@ -119,5 +119,5 @@ Large orchestration lives in `cloud-app.tsx`. Prefer that file for wiring; prefe
 ## What not to reinvent here
 
 - Astryx component rules → [AGENTS.md](../AGENTS.md)
-- Semver / release recipe → [`.cursor/rules/releases.mdc`](../.cursor/rules/releases.mdc)
-- PR author paragraph rule → [`.cursor/rules/pull-requests.mdc`](../.cursor/rules/pull-requests.mdc)
+- Semver / release recipe → [`.claude/rules/releases.md`](../.claude/rules/releases.md)
+- PR author paragraph rule → [`.claude/rules/pull-requests.md`](../.claude/rules/pull-requests.md)
