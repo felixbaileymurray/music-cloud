@@ -106,6 +106,14 @@ git merge origin/main
 git push origin dev
 ```
 
-## Hotfixes
+## Patches and hotfixes
 
-Branch from the release tag or from `main`, ship a **PATCH**, tag + GitHub Release, then merge back into `dev`.
+The steps above are for **MINOR** and **MAJOR** releases, which ship everything on `dev`. For a small **PATCH** or a hotfix, ship only the chosen commits:
+
+1. Branch `release/X.Y.Z` from `main` (not `dev`, which already contains all unreleased work).
+2. Cherry-pick the chosen commits from `dev` in merge order, or commit the hotfix directly.
+3. Bump the version and CHANGELOG on the release branch.
+4. Open the PR into `main`, merge with a merge commit, tag, and create the GitHub Release as above.
+5. Merge `main` back into `dev`.
+
+Tell the user which `dev` commits the patch leaves out.
