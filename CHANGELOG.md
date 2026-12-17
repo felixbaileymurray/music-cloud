@@ -5,6 +5,16 @@ All notable changes to Bricola are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/).
 
+## 1.0.1
+
+Maintenance release. No new features.
+
+### Changed
+
+- Dependency updates, including Next.js 16.3.6 → 16.5.3
+- Docs describe how the app works; local setup instructions removed
+- Agent rules moved to `.claude/rules/`
+
 ## 1.0.0
 
 First major release. Bricola is a way of exploring and sharing music in an interactive visual format.
