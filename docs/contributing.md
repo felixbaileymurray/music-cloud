@@ -20,7 +20,6 @@ Title style: imperative, specific (see recent merges into `dev`).
 
 ## Local checks
 
-- Follow [setup.md](setup.md).
 - Run `npm run astryx:check`, `npm run lint`, and `npm run build` when the change warrants it.
 - After theme source edits, run `npm run theme:check` (or `theme:build`).
 

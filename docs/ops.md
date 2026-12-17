@@ -13,12 +13,14 @@ Deploy is expected to follow `main` (Vercel or equivalent). Local `.vercel` meta
 
 ## Production env
 
-Set the same server variables as local (see [setup.md](setup.md) and [`.env.example`](../.env.example)):
+Set these server variables on the host:
 
-- `SPOTIFY_CLIENT_ID`
-- `SPOTIFY_CLIENT_SECRET`
-- `SPOTIFY_REDIRECT_URI` — e.g. `https://bricola.art/api/spotify/callback`
-- `SPOTIFY_COOKIE_SECRET` — different from local; strong random value
+- `SPOTIFY_CLIENT_ID` — Spotify app client id
+- `SPOTIFY_CLIENT_SECRET` — Spotify app client secret
+- `SPOTIFY_REDIRECT_URI` — exact callback URL, e.g. `https://bricola.art/api/spotify/callback`
+- `SPOTIFY_COOKIE_SECRET` — seals the session cookie; strong random value, unique to production
+
+Without them the app still runs, but Spotify connect is unavailable.
 
 Do not use `NEXT_PUBLIC_` for these. Allowlist the production redirect URI in the Spotify Developer Dashboard.
 
@@ -38,4 +40,4 @@ After `1.0.0`, bump **MINOR** for new capability, **PATCH** for fixes, and **MAJ
 
 ## Secrets
 
-Never commit `.env.local` or real Spotify credentials. Rotate `SPOTIFY_COOKIE_SECRET` if it leaks; existing sessions become invalid.
+Never commit env files or real Spotify credentials. Rotate `SPOTIFY_COOKIE_SECRET` if it leaks; existing sessions become invalid.

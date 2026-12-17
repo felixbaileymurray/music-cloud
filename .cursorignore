@@ -1,6 +1,5 @@
-# Local secrets — keep out of AI indexing (template stays visible)
+# Local secrets — keep out of AI indexing
 .env*
-!.env.example
 
 # Host / deploy metadata (may contain tokens)
 .vercel
