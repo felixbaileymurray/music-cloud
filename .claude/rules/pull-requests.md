@@ -14,6 +14,12 @@ When the user asks to create or open a pull request:
 2. After they reply, draft the rest of the PR using their paragraph at the top of the body (see format below).
 3. Then push if needed and create the PR.
 
+## PR title
+
+- Imperative and specific, in sentence case. Example: "Add Save modal with image and JSON cloud export".
+- No trailing full stop and no `feat:`-style prefix.
+- Release PRs: "Release X.Y.Z".
+
 ## PR body format
 
 ```markdown
@@ -32,4 +38,3 @@ When the user asks to create or open a pull request:
 ## Git commands
 
 - Use `git log dev..HEAD` and `git diff dev...HEAD` (not `main`) to understand what the PR will include.
-- Follow the repo's existing PR title style from recent merged PRs on `dev`.
