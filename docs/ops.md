@@ -26,7 +26,7 @@ Do not use `NEXT_PUBLIC_` for these. Allowlist the production redirect URI in th
 
 ## Releases
 
-Versioning and the cut checklist live in [`.cursor/rules/releases.mdc`](../.cursor/rules/releases.mdc). Do not copy that recipe here.
+Versioning and the cut checklist live in [`.claude/rules/releases.md`](../.claude/rules/releases.md). Do not copy that recipe here.
 
 Summary:
 

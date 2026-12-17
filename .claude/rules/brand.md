@@ -1,16 +1,11 @@
----
-description: Product brand vs stable app id (bricola vs collage)
-alwaysApply: true
----
-
 # Brand and app id
 
 Two layers — do not conflate them.
 
 | Layer | Module | When it changes |
 |-------|--------|-----------------|
-| **Product brand** | [`src/lib/brand.ts`](src/lib/brand.ts) | User-visible rename (name, slug, domain) |
-| **App id** | [`src/lib/app-id.ts`](src/lib/app-id.ts) | Almost never — storage and share protocol |
+| **Product brand** | [`src/lib/brand.ts`](../../src/lib/brand.ts) | User-visible rename (name, slug, domain) |
+| **App id** | [`src/lib/app-id.ts`](../../src/lib/app-id.ts) | Almost never — storage and share protocol |
 
 ## Rules
 

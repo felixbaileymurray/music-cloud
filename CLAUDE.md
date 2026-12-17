@@ -1,11 +1,15 @@
 # Repository guidelines (Claude Code)
 
-Canonical agent instructions live in **[AGENTS.md](./AGENTS.md)** (Next.js notes, Astryx UI rules, local checks, docs style). Apply the Next.js and Astryx rules for changes under `src/`.
+@AGENTS.md
 
-Also use when reviewing or editing:
+Apply the Next.js and Astryx rules in AGENTS.md for changes under `src/`.
 
-- [.cursor/rules/pull-requests.mdc](.cursor/rules/pull-requests.mdc) — base branch, author paragraph, PR format. Read before opening a PR.
-- [.cursor/rules/releases.mdc](.cursor/rules/releases.mdc) — versioning and release steps. Read before cutting a release.
+Rules in [`.claude/rules/`](.claude/rules/) load automatically:
+
+- [brand.md](.claude/rules/brand.md) — product naming and storage ids
+- [pull-requests.md](.claude/rules/pull-requests.md) — base branch, author paragraph, PR format
+- [releases.md](.claude/rules/releases.md) — versioning and release steps
+
+Read when relevant:
+
 - [docs/architecture.md](docs/architecture.md) — data flow and APIs
-
-Product naming and storage ids: [.cursor/rules/brand.mdc](.cursor/rules/brand.mdc) (import `brand` / `APP_ID` helpers; do not hardcode product or protocol strings in components).
