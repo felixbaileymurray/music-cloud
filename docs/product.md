@@ -45,4 +45,4 @@ Spotify create currently builds **track** clouds. Manual create supports album o
 
 ## Brand vs storage
 
-User-facing name, domain, and download stems come from `src/lib/brand.ts`. Storage DB names and the share hash prefix come from `src/lib/app-id.ts`. See [`.cursor/rules/brand.mdc`](../.cursor/rules/brand.mdc).
+User-facing name, domain, and download stems come from `src/lib/brand.ts`. Storage DB names and the share hash prefix come from `src/lib/app-id.ts`. See [`.claude/rules/brand.md`](../.claude/rules/brand.md).

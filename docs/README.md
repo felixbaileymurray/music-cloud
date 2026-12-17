@@ -15,7 +15,7 @@ Also see:
 - [../README.md](../README.md) — entry point
 - [../CHANGELOG.md](../CHANGELOG.md) — shipped versions
 - [../AGENTS.md](../AGENTS.md) — Next.js note, Astryx UI rules, local checks, docs style (agents)
-- [../.cursor/rules/](../.cursor/rules/) — brand, PR, and release policy (agents)
+- [../.claude/rules/](../.claude/rules/) — brand, PR, and release policy (agents)
 
 ## Read this if…
 
@@ -23,7 +23,7 @@ Also see:
 |------|------------|
 | Understand product intent | [product.md](product.md) |
 | Change resolve, share, or Spotify | [architecture.md](architecture.md) |
-| Open a PR | [pull-requests.mdc](../.cursor/rules/pull-requests.mdc) |
+| Open a PR | [pull-requests.md](../.claude/rules/pull-requests.md) |
 | Cut a release or check deploy | [ops.md](ops.md) |
 | Advisory PR review (Bugbot) | [code-review-ci.md](code-review-ci.md) |
 | Astryx CI and Design System Reviewer | [astryx-ci.md](astryx-ci.md) |

@@ -1,8 +1,3 @@
----
-description: How to open pull requests for this repo (base branch, author paragraph, body format)
-alwaysApply: true
----
-
 # Pull requests
 
 ## Base branch

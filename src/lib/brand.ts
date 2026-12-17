@@ -1,4 +1,4 @@
-/** Product brand — see `.cursor/rules/brand.mdc`. Change here when the product is renamed. */
+/** Product brand — see `.claude/rules/brand.md`. Change here when the product is renamed. */
 const domain = "bricola.art";
 
 export const brand = {
