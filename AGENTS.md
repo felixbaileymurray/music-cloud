@@ -37,3 +37,12 @@ MORE CLI:
   swizzle <Name>     eject component source for deep customization
   upgrade --apply    run after any Astryx or integration dependency bump
 <!-- ASTRYX:END -->
+
+## Local checks
+
+- Run `npm run astryx:check`, `npm run lint`, and `npm run build` when the change warrants it.
+- After theme source edits, run `npm run theme:build`, or confirm with `npm run theme:check`.
+
+## Docs
+
+Keep docs short and factual (STE-100 style). Update [docs/architecture.md](docs/architecture.md) when data flow or APIs change. Put unshipped ideas only in [docs/roadmap.md](docs/roadmap.md).
