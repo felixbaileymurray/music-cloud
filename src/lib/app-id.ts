@@ -1,4 +1,4 @@
-/** Stable technical id — see `.cursor/rules/brand.mdc`. Do not change when the product is renamed. */
+/** Stable technical id — see `.claude/rules/brand.md`. Do not change when the product is renamed. */
 export const APP_ID = "collage";
 
 /** Share URL hash prefix (token + format version). */
