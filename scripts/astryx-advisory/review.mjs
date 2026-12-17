@@ -1,7 +1,6 @@
 #!/usr/bin/env node
 /**
  * Design System Reviewer. Requires @astryxdesign/cli in the repo.
- * General bug review is Cursor Bugbot (docs/code-review-ci.md), not this script.
  *
  * Local dry-run:
  *   BASE=origin/dev HEAD=HEAD node scripts/astryx-advisory/review.mjs --dry-run

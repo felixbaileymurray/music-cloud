@@ -9,7 +9,7 @@
 
 Production site: `https://bricola.art` (product domain from `src/lib/brand.ts`).
 
-Deploy is expected to follow `main` (Vercel or equivalent). Local `.vercel` metadata is gitignored and excluded from AI indexing.
+Deploy is expected to follow `main` (Vercel or equivalent). Local `.vercel` metadata is gitignored.
 
 ## Production env
 
