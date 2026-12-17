@@ -10,7 +10,6 @@ This is not a library player. Items without a matched, playable preview never en
 |-----|------------|
 | [docs/README.md](docs/README.md) | Doc index |
 | [docs/product.md](docs/product.md) | Product intent and journeys |
-| [docs/setup.md](docs/setup.md) | Local install and env |
 | [docs/architecture.md](docs/architecture.md) | Stack, data flow, APIs |
 | [docs/contributing.md](docs/contributing.md) | Branches, PRs, conventions |
 | [docs/ops.md](docs/ops.md) | Deploy and releases |
@@ -19,18 +18,6 @@ This is not a library player. Items without a matched, playable preview never en
 | [CHANGELOG.md](CHANGELOG.md) | Released changes |
 
 Agent UI rules live in [AGENTS.md](AGENTS.md). Branch and brand policy live under [`.cursor/rules/`](.cursor/rules/).
-
-## Quick start
-
-```bash
-npm install
-cp .env.example .env.local
-npm run dev
-```
-
-Open [http://127.0.0.1:43217](http://127.0.0.1:43217). Use that host, not `localhost`. See [docs/setup.md](docs/setup.md).
-
-Spotify is optional. Without it, use manual upload or **See an example**.
 
 ## Scripts
 
@@ -51,7 +38,7 @@ Spotify is optional. Without it, use manual upload or **See an example**.
 
 ## Use
 
-1. **Create** → Connect Spotify, upload a list, or open an example.
+1. **Create** → Connect Spotify, upload a list, or open an example. Spotify is optional.
 2. Wait for resolve (Deezer, then iTunes). Each preview is probed. Unmatched items are dropped.
 3. Set cloud size. Cover size follows listen count or rank weight.
 4. Click once to unlock audio, then hover.
